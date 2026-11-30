@@ -7,6 +7,11 @@
   "scripts": {
     "dev:web": "pnpm --filter @edith/web dev",
     "dev:desktop": "pnpm --filter @edith/desktop dev",
+    "dev:mobile": "pnpm --filter @edith/mobile start",
+    "test:desktop": "pnpm --filter @edith/desktop test",
+    "test:web": "pnpm --filter @edith/web test",
+    "test:mobile": "pnpm --filter @edith/mobile test",
+    "test:all": "pnpm test:desktop && pnpm test:web && pnpm test:mobile",
     "dev:all": "turbo run dev --parallel",
     "build": "turbo run build",
     "lint": "turbo run lint"
