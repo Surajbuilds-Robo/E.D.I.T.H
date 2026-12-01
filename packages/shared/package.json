@@ -1,0 +1,7 @@
+{
+  "name": "@edith/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared cross-platform voice interfaces and utilities for E.D.I.T.H."
+}
